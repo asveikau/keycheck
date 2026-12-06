@@ -50,7 +50,7 @@ check_key() {
       advise_rm "$file" "$private"
       ;;
    *)
-      eval "min=\${"$algo"_min}"
+      eval "min=\${"$algo"_min-0}"
       eval "rec=\${"$algo"_rec}"
       if [ "$bits" -lt "$min" ]; then
          if [ "$rec" != '' ]; then
