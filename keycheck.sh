@@ -45,7 +45,7 @@ check_key() {
       comment $file: could not parse key.  Consider removal.
       advise_rm "$file" "$private"
       ;;
-   ed25519)
+   dsa|ed25519)
       comment $file: $algo is considered compromised.  Consider removal.
       advise_rm "$file" "$private"
       ;;
